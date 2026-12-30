@@ -1,6 +1,6 @@
 {
   "name": "@mobeuv/react-native-check-ip",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Get public IP address using trusted APIs in React Native.",
   "main": "lib/commonjs/index.js",
   "module": "lib/module/index.js",
