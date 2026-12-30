@@ -1,7 +1,8 @@
 import * as React from 'react';
 
 import { StyleSheet, View, Text } from 'react-native';
-import { CheckIp, getIp } from '@mobeuv/react-native-check-ip';
+import { getIp } from '@mobeuv/react-native-check-ip';
+import type { CheckIp } from '@mobeuv/react-native-check-ip';
 
 export default function App() {
   const [firstResult, setFirstResult] = React.useState<CheckIp | undefined>();

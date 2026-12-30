@@ -1,6 +1,18 @@
 {
-  "extends": "../tsconfig",
+  "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    // Avoid expo-cli auto-generating a tsconfig
-  }
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "paths": {
+      "@mobeuv/react-native-check-ip": [
+        "../src/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "index.js",
+    "babel.config.js",
+    "metro.config.js"
+  ]
 }

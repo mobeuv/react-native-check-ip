@@ -1,28 +1,30 @@
 {
+  "extends": "@react-native/typescript-config",
   "compilerOptions": {
-    "baseUrl": "./",
     "paths": {
-      "react-native-check-ip": ["./src/index"]
+      "@mobeuv/react-native-check-ip": [
+        "./src/index.ts"
+      ]
     },
-    "allowUnreachableCode": false,
-    "allowUnusedLabels": false,
-    "esModuleInterop": true,
-    "importsNotUsedAsValues": "error",
-    "forceConsistentCasingInFileNames": true,
-    "jsx": "react",
-    "lib": ["esnext"],
-    "module": "esnext",
-    "moduleResolution": "node",
-    "noFallthroughCasesInSwitch": true,
-    "noImplicitReturns": true,
-    "noImplicitUseStrict": false,
-    "noStrictGenericChecks": false,
+    "verbatimModuleSyntax": true,
     "noUncheckedIndexedAccess": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "resolveJsonModule": true,
-    "skipLibCheck": true,
-    "strict": true,
-    "target": "esnext"
-  }
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitReturns": true,
+    "allowUnreachableCode": false,
+    "allowUnusedLabels": false,
+    "types": [
+      "jest",
+      "react-native"
+    ]
+  },
+  "include": [
+    "src"
+  ],
+  "exclude": [
+    "example",
+    "lib",
+    "node_modules"
+  ]
 }
